@@ -1,0 +1,12 @@
+[project]
+name = "similarity-showdown"
+version = "0.1.0"
+description = "Interactive educational app teaching vector distance/similarity metrics"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.41.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
